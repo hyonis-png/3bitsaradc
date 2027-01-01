@@ -1,0 +1,37 @@
+.subckt sar_controller clk reset comp_out dac_out_0 dac_out_1 dac_out_2 result_0 result_1 result_2 done VDD GND
+X0 reset GND GND VDD VDD n12 sky130_fd_sc_hd__clkinv_1
+X1 n13 GND GND VDD VDD n14 sky130_fd_sc_hd__clkinv_1
+X2 result_2 dac_out_2 n15 GND GND VDD VDD n16 sky130_fd_sc_hd__mux2_1
+X3 n14 done n15 GND GND VDD VDD n17 sky130_fd_sc_hd__a21o_1
+X4 n13 n18 dac_out_2 GND GND VDD VDD n19 sky130_fd_sc_hd__nor3_1
+X5 n18 comp_out n19 GND GND VDD VDD n20 sky130_fd_sc_hd__a21oi_1
+X6 reset GND GND VDD VDD n21 sky130_fd_sc_hd__clkinv_1
+X7 reset GND GND VDD VDD n22 sky130_fd_sc_hd__clkinv_1
+X8 reset GND GND VDD VDD n23 sky130_fd_sc_hd__clkinv_1
+X9 reset GND GND VDD VDD n24 sky130_fd_sc_hd__clkinv_1
+X10 reset GND GND VDD VDD n25 sky130_fd_sc_hd__clkinv_1
+X11 reset GND GND VDD VDD n26 sky130_fd_sc_hd__clkinv_1
+X12 comp_out GND GND VDD VDD n27 sky130_fd_sc_hd__clkinv_1
+X13 reset GND GND VDD VDD n28 sky130_fd_sc_hd__clkinv_1
+X14 reset GND GND VDD VDD n29 sky130_fd_sc_hd__clkinv_1
+X15 reset GND GND VDD VDD n30 sky130_fd_sc_hd__clkinv_1
+X16 reset GND GND VDD VDD n31 sky130_fd_sc_hd__clkinv_1
+X17 n13 n18 comp_out GND GND VDD VDD n32 sky130_fd_sc_hd__nor3_1
+X18 n33 n32 GND GND VDD VDD n34 sky130_fd_sc_hd__lpflow_inputiso1p_1
+X19 n15 result_0 GND GND VDD VDD n35 sky130_fd_sc_hd__nor2_1
+X20 n15 comp_out n35 GND GND VDD VDD n36 sky130_fd_sc_hd__a21oi_1
+X21 n13 n33 GND GND VDD VDD n37 sky130_fd_sc_hd__nor2_1
+X22 n33 n27 dac_out_1 n37 n18 GND GND VDD VDD n38 sky130_fd_sc_hd__a221o_1
+X23 result_1 dac_out_1 n15 GND GND VDD VDD n39 sky130_fd_sc_hd__mux2_1
+X24 clk n38 n28 GND GND VDD VDD dac_out_1 sky130_fd_sc_hd__dfrtp_1
+X25 clk n20 n21 GND GND VDD VDD dac_out_2 sky130_fd_sc_hd__dfstp_1
+X26 clk n34 n22 GND GND VDD VDD dac_out_0 sky130_fd_sc_hd__dfrtp_1
+X27 clk n17 n23 GND GND VDD VDD done sky130_fd_sc_hd__dfrtp_1
+X28 clk n15 n31 GND GND VDD VDD n13 sky130_fd_sc_hd__dfstp_1
+X29 clk n18 n24 GND GND VDD VDD n33 sky130_fd_sc_hd__dfrtp_1
+X30 clk n13 n30 GND GND VDD VDD n18 sky130_fd_sc_hd__dfrtp_1
+X31 clk n33 n12 GND GND VDD VDD n15 sky130_fd_sc_hd__dfrtp_1
+X32 clk n36 n29 GND GND VDD VDD result_0 sky130_fd_sc_hd__dfrtp_1
+X33 clk n39 n26 GND GND VDD VDD result_1 sky130_fd_sc_hd__dfrtp_1
+X34 clk n16 n25 GND GND VDD VDD result_2 sky130_fd_sc_hd__dfrtp_1
+.ends sar_controller

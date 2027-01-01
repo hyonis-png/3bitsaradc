@@ -1,0 +1,21 @@
+SAR Controller Testbench
+
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+
+.include /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice
+
+.include sar_controller_fixed.spice
+
+V1 VDD 0 1.8
+V2 clk 0 PULSE(0 1.8 1u 1n 1n 500n 1u)
+V3 reset 0 PULSE(1.8 0 500n 1n 1n 20u 40u)
+V4 comp_out 0 0
+
+Xsar clk reset comp_out d0 d1 d2 r0 r1 r2 done VDD 0 sar_controller
+
+.control
+tran 1n 10u
+plot v(d2) v(d1)+2 v(d0)+4 v(done)+6
+.endc
+
+.end
