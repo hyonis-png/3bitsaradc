@@ -257,6 +257,7 @@ circuit connections and loading between blocks.
 - [ ] INL and DNL characterization
 - [ ] Physical layout
       
+<img width="631" height="500" alt="image" src="https://github.com/user-attachments/assets/c920be21-b87d-4486-b55a-c4a8d83a6763" />
 
 <img width="630" height="266" alt="image" src="https://github.com/user-attachments/assets/ec9d9858-953c-4728-b90d-c43109751a3b" />
 <img width="722" height="512" alt="image" src="https://github.com/user-attachments/assets/2fb3ec4d-328a-4ba6-9889-4fe8a951b1ff" />
