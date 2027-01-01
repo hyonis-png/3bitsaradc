@@ -571,18 +571,3 @@ between these stages and understanding how schematic
 connectivity, synthesized logic and physical
 manufacturing constraints affect circuit behaviour.
       
-<img width="631" height="500" alt="image" src="https://github.com/user-attachments/assets/c920be21-b87d-4486-b55a-c4a8d83a6763" />
-
-<img width="630" height="266" alt="image" src="https://github.com/user-attachments/assets/ec9d9858-953c-4728-b90d-c43109751a3b" />
-<img width="722" height="512" alt="image" src="https://github.com/user-attachments/assets/2fb3ec4d-328a-4ba6-9889-4fe8a951b1ff" />
-<img width="372" height="191" alt="image" src="https://github.com/user-attachments/assets/ad943bdf-39f7-423c-8a80-2bc1999a0289" />
-<img width="626" height="482" alt="image" src="https://github.com/user-attachments/assets/e6f851bb-faaa-41a8-89df-ebd3f32e49a4" />
-<img width="498" height="405" alt="image" src="https://github.com/user-attachments/assets/1ab615aa-9614-4dbc-8c88-251e1f728415" />
-<img width="604" height="478" alt="image" src="https://github.com/user-attachments/assets/368ab45b-db0b-4dec-abd6-16f103d5a4fe" />
-<img width="676" height="414" alt="image" src="https://github.com/user-attachments/assets/7ee64471-28df-447c-9fdd-510d420ffca0" />
-<img width="329" height="751" alt="image" src="https://github.com/user-attachments/assets/bd5d6374-6f5c-408b-8557-6ec2c243f299" />
-
-
-
-
-
