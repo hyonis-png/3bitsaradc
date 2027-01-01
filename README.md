@@ -256,6 +256,8 @@ circuit connections and loading between blocks.
 - [ ] Full ADC functional verification
 - [ ] INL and DNL characterization
 - [ ] Physical layout
+      
+[Untitled document (1).pdf](https://github.com/user-attachments/files/37067990/Untitled.document.1.pdf)
 
 
 
