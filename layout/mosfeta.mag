@@ -1,0 +1,63 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1787701107
+<< metal1 >>
+rect 32 1758 164 1998
+rect 46 1162 138 1248
+rect 136 402 666 500
+rect 130 10 660 108
+<< metal2 >>
+rect -158 1626 170 1688
+rect -164 1560 170 1626
+rect -164 1498 164 1560
+rect -164 210 106 1498
+rect 190 188 554 310
+rect 96 -62 230 2
+rect 430 -62 548 188
+rect 96 -184 558 -62
+rect 96 -186 230 -184
+<< metal3 >>
+rect 190 1458 600 1460
+rect 150 1384 600 1458
+rect 190 1382 600 1384
+rect 108 950 202 1150
+rect 450 950 596 1382
+rect 108 874 610 950
+rect 200 872 610 874
+use sky130_fd_pr__nfet_01v8_34VMYE  sky130_fd_pr__nfet_01v8_34VMYE_0
+timestamp 1787593449
+transform 1 0 158 0 1 257
+box -211 -310 211 310
+use sky130_fd_pr__pfet_01v8_VJT448  sky130_fd_pr__pfet_01v8_VJT448_0
+timestamp 0
+transform 1 0 104 0 1 1514
+box -211 -419 211 419
+<< labels >>
+rlabel metal2 -164 210 106 1626 1 VOUT
+port 4 n
+rlabel space 488 274 1018 372 7 VIN
+rlabel space 624 168 1154 266 1 VIN
+rlabel metal2 -158 210 106 1688 1 VOUT
+port 4 n
+rlabel space 426 1438 674 1792 1 VDD
+port 2 n
+rlabel metal1 136 402 666 500 1 VIN
+port 3 n
+rlabel metal2 430 -184 548 310 1 GND
+rlabel metal3 450 872 596 1460 1 VDD
+port 2 n
+rlabel metal1 32 1758 164 1998 1 VBD
+port 1 n
+rlabel metal3 190 1382 600 1460 1 VDD
+port 2 n
+rlabel metal2 190 188 554 310 1 GND
+port 0 n
+rlabel metal2 96 -186 230 2 1 GND
+port 0 n
+rlabel metal2 96 -184 558 -62 1 GND
+rlabel metal3 108 874 202 1150 1 VDD
+rlabel metal3 200 872 610 950 1 VDD
+rlabel metal3 150 1384 600 1458 1 VDD
+port 2 n
+<< end >>

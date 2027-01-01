@@ -1,0 +1,31 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1798769457
+<< metal1 >>
+rect 480 580 620 620
+rect 480 360 560 580
+rect 340 320 560 360
+rect 960 520 1180 560
+rect 960 320 1020 520
+rect 700 180 740 200
+rect 720 -160 760 180
+rect 1240 -160 1280 140
+rect 720 -220 1280 -160
+use sky130_fd_pr__nfet_01v8_AW7V4E  sky130_fd_pr__nfet_01v8_AW7V4E_1
+timestamp 1798768788
+transform 1 0 639 0 1 335
+box -246 -410 246 410
+use sky130_fd_pr__nfet_01v8_AW7V4E  sky130_fd_pr__nfet_01v8_AW7V4E_2
+timestamp 1798768788
+transform 1 0 1153 0 1 277
+box -246 -410 246 410
+use sky130_fd_pr__pfet_01v8_E7ZUG8  sky130_fd_pr__pfet_01v8_E7ZUG8_0
+timestamp 1798769457
+transform 1 0 693 0 1 1486
+box -246 -619 246 619
+use sky130_fd_pr__pfet_01v8_E7ZUG8  sky130_fd_pr__pfet_01v8_E7ZUG8_1
+timestamp 1798769457
+transform 1 0 1173 0 1 1426
+box -246 -619 246 619
+<< end >>

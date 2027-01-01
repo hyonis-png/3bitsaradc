@@ -1,0 +1,78 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1798773511
+<< metal1 >>
+rect 1160 4460 1360 4540
+rect 1160 3920 1200 4460
+rect 1260 3980 1360 4460
+rect 1260 3940 2060 3980
+rect 760 2860 1000 3000
+rect 760 2200 820 2860
+rect 1840 2340 1900 2380
+rect 1980 2300 2020 3940
+rect 1940 2200 2020 2300
+rect 760 2140 1300 2200
+rect 1940 2160 2000 2200
+rect 780 1880 820 2140
+rect 760 1740 820 1880
+rect 1260 1660 1300 2140
+rect 1840 2000 1900 2040
+rect 580 1120 620 1180
+rect 540 780 600 1120
+rect 540 740 920 780
+rect 540 620 600 740
+rect 480 580 620 620
+rect 480 360 560 580
+rect 860 560 920 740
+rect 860 540 1160 560
+rect 860 520 1180 540
+rect 1940 420 2020 480
+rect 340 320 560 360
+rect 2020 260 2080 340
+rect 700 180 740 200
+rect 1880 180 1980 220
+rect 720 -160 760 180
+rect 2040 140 2080 260
+rect 1240 -160 1280 140
+rect 2020 120 2080 140
+rect 1900 80 2080 120
+rect 1900 -160 2060 80
+rect 720 -220 2060 -160
+<< metal2 >>
+rect 1860 1980 2020 2060
+rect 980 800 1100 1100
+rect 1920 800 2000 1980
+rect 980 700 2000 800
+rect 980 260 1100 700
+rect 1920 440 2000 700
+rect 1920 380 2020 440
+use sky130_fd_pr__nfet_01v8_AW7V4E  sky130_fd_pr__nfet_01v8_AW7V4E_1
+timestamp 1798768788
+transform 1 0 639 0 1 335
+box -246 -410 246 410
+use sky130_fd_pr__nfet_01v8_AW7V4E  sky130_fd_pr__nfet_01v8_AW7V4E_2
+timestamp 1798768788
+transform 1 0 1153 0 1 277
+box -246 -410 246 410
+use sky130_fd_pr__nfet_01v8_PHAC7Z  sky130_fd_pr__nfet_01v8_PHAC7Z_0
+timestamp 0
+transform 1 0 1978 0 1 307
+box -211 -260 211 260
+use sky130_fd_pr__pfet_01v8_7HN6Y2  sky130_fd_pr__pfet_01v8_7HN6Y2_0
+timestamp 0
+transform 1 0 1898 0 1 2186
+box -211 -319 211 319
+use sky130_fd_pr__pfet_01v8_E7ZUG8  sky130_fd_pr__pfet_01v8_E7ZUG8_0
+timestamp 1798769457
+transform 1 0 693 0 1 1486
+box -246 -619 246 619
+use sky130_fd_pr__pfet_01v8_E7ZUG8  sky130_fd_pr__pfet_01v8_E7ZUG8_1
+timestamp 1798769457
+transform 1 0 1173 0 1 1426
+box -246 -619 246 619
+use sky130_fd_pr__pfet_01v8_SG95YH  sky130_fd_pr__pfet_01v8_SG95YH_0
+timestamp 0
+transform 1 0 1073 0 1 3426
+box -246 -1019 246 1019
+<< end >>
