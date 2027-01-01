@@ -257,6 +257,8 @@ circuit connections and loading between blocks.
 - [ ] INL and DNL characterization
 - [ ] Physical layout
 
+
+
 ## 8. Future Improvements
 
 - Replace the unclocked comparator with a StrongARM latch.
